@@ -1,6 +1,5 @@
 # TableSpot | AI-Powered Real-Time Multi-Restaurant Table Booking Platform
 
-> **SMIT Web and Mobile Application Assessment Project**  
 > **Tech Stack:** MERN (MongoDB, Express, React, Node.js), Socket.io, Cloudinary CDN, Google Gemini AI, JWT, and Tailwind CSS.
 
 ---
@@ -97,7 +96,7 @@ Inspect or edit `server/.env`:
 ```env
 PORT=5000
 MONGODB_URI=mongodb://127.0.0.1:27017/restaurant_booking
-JWT_SECRET=supersecret_restaurant_jwt_key_2026_xyz
+JWT_SECRET=YOUR_JWT_SECRET
 
 # Gemini AI (Optional - Heuristic recommendation engine runs automatically if omitted)
 GEMINI_API_KEY=YOUR_GEMINI_API_KEY
