@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-beige-50 text-[#2C1E26] min-h-screen antialiased selection:bg-eggplant-800 selection:text-beige-100;
+  }
+
+  h1, h2, h3, .font-editorial {
+    @apply font-serif;
+  }
+}
+
+/* Custom Luxury Scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #F2EBE2;
+}
+::-webkit-scrollbar-thumb {
+  background: #C2AA93;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #614051;
+}
+
+/* Elegant glassmorphism */
+.glass-panel {
+  background: rgba(250, 247, 243, 0.88);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(97, 64, 81, 0.12);
+}
+
+.luxury-card {
+  background: #FFFFFF;
+  border: 1px solid rgba(97, 64, 81, 0.10);
+  box-shadow: 0 4px 20px -2px rgba(97, 64, 81, 0.05);
+}
+
+.luxury-card:hover {
+  border-color: rgba(97, 64, 81, 0.25);
+  box-shadow: 0 10px 25px -4px rgba(97, 64, 81, 0.10);
+}
